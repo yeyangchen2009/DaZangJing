@@ -369,6 +369,33 @@ foreach ($folder in $folders) {
 - **文档维护**：保持Changelog和prompt文档的实时更新
 - **推送验证**：确认双平台推送都成功完成
 
+#### 31. 最新文件更新
+**用户请求**：我更新了几个文件，写一下changelog 和 prompt，然后推到远程仓库
+
+**实施内容**：
+1. **文件更新**：
+   - 更新了README.md主页面内容
+   - 优化了导航栏和侧边栏结构
+   - 添加了新的图片资源文件
+
+2. **文档更新**：
+   - 更新Changelog.md，添加v2.0.0版本记录
+   - 扩展prompt.md，补充最新的开发过程记录
+
+3. **双平台推送**：
+   - 添加所有修改到Git暂存区
+   - 提交更改并添加描述性提交信息
+   - 同时推送到GitHub和Gitee远程仓库
+
+**变更文件列表**：
+- README.md - 主页面内容更新
+- _navbar.md - 导航栏优化
+- _sidebar.md - 侧边栏调整
+- prompt.md - 开发记录更新
+- Changelog.md - 版本记录更新
+- DaZangJing/README.md - 新增文件
+- _media/fojiao13.jpg - 新增图片资源
+
 ## 技术要点总结
 
 ### 1. 技术栈
@@ -384,7 +411,7 @@ foreach ($folder in $folders) {
 - `_navbar.md` - 顶部导航栏
 - `_coverpage.md` - 封面页配置
 - `README.md` - 首页内容
-- `各部门/readme.md` - 部门概览页面
+- `各部门/README.md` - 部门概览页面
 - `Changelog.md` - 版本变更日志
 - `prompt.md` - 项目开发复盘文档
 - `.nojekyll` - GitHub Pages配置

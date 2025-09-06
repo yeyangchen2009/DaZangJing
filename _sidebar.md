@@ -1,5 +1,7 @@
 - [**首页**](/README.md)
 
+- [總錄-適宜搜索](DaZangJing/README.md)
+
 ---
 
 - [01 阿含部（0001-0151）-151](DaZangJing/01%20阿含部（0001-0151）/README.md)
