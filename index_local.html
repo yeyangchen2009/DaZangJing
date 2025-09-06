@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>大藏經</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="description" content="大藏經數字化文獻，包含阿含部、本緣部、般若部等26個部分的完整佛教經典">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <!-- 設置網站圖標 -->
+  <link rel="icon" type="image/jpeg" href="_media/favicon.jpg">
+  <link rel="shortcut icon" type="image/jpeg" href="_media/favicon.jpg">
+  <link rel="apple-touch-icon" href="_media/favicon.jpg">
+  <meta name="msapplication-TileImage" content="_media/favicon.jpg">
+  <!-- Docsify 主題樣式 -->
+  <!-- <link rel="stylesheet" href="lib/buble.css">  -->
+  <link rel="stylesheet" href="lib/pure.css">
+  <!-- <link rel="stylesheet" href="lib/dolphin.css"> -->
+  <!-- <link rel="stylesheet" href="lib/themes/vue.css"> -->
+  <!-- <link rel="stylesheet" href="lib/dark.css"> -->
+
+  <!-- 自定義樣式 -->
+  <style>
+    .app-name-link img {
+      width: 30px;
+      height: 30px;
+    }
+    .sidebar {
+      border-right: 1px solid #eee;
+    }
+    .content {
+      padding-top: 60px;
+    }
+    .cover.show {
+      background: linear-gradient(to left bottom, hsl(118, 100%, 85%) 0%, hsl(181, 100%, 85%) 100%);
+    }
+    .cover-main > p:last-child a {
+      color: #fff;
+      background: rgba(0, 0, 0, 0.1);
+      border: 1px solid #fff;
+    }
+    .cover-main > p:last-child a:hover {
+      background: #fff;
+      color: #42b883;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div style="text-align: center; padding: 50px;">
+      <h1>🙏 大藏經載入中...</h1>
+      <p>正在準備佛教經典文獻，請稍候...</p>
+    </div>
+  </div>
+  
+  <script>
+    window.$docsify = {
+	  el:'#app',/* docsify初始化的挂载元素，默认#app,不存在则挂载在body上 */
+      // 網站名稱
+      name: '大藏經',
+      // 倉庫地址
+      // repo: 'https://github.com/yeyangchen2009/DaZangJing',
+      // 首頁文件
+      homepage: 'README.md',
+      // 最大目錄層級
+      maxLevel: 6,
+      // 子目錄層級
+      subMaxLevel: 6,
+      // 載入側邊欄
+      loadSidebar: true,
+      sidebarDisplayLevel: 1,
+      // 自動生成側邊欄
+      autoHeader: true,
+      // 載入導航欄
+      loadNavbar: true,
+      // 封面頁面
+      coverpage: true,
+      // 首页只显示封面
+      onlyCover: true,
+      // 主題顏色
+      themeColor: '#42b883',
+      // 路由模式
+      routerMode: 'hash',
+      // 編碼處理
+      charset: 'utf-8',
+      // 別名處理
+      alias: {
+      //  '/.*/_sidebar.md': '/_sidebar.md',
+        '/.*/_navbar.md': '/_navbar.md'
+      },
+      // 搜索配置
+      search: {
+        maxAge: 86400000, // 過期時間，單位毫秒，一天
+        paths: 'auto',
+        placeholder: '🔍 搜索經典文獻...',
+        noData: '😥 找不到結果',
+        depth: 6,
+        hideOtherSidebarContent: false,
+      },
+      // 複製代碼配置
+      copyCode: {
+        buttonText: '複製',
+        errorText: '錯誤',
+        successText: '已複製'
+      },
+      // 分頁導航
+      pagination: {
+        previousText: '上一篇',
+        nextText: '下一篇',
+        crossChapter: true,
+        crossChapterText: true
+      },
+      // 自定義插件
+      plugins: [
+        // 編輯按鈕和頁腳插件
+        function (hook, vm) {
+        //   hook.beforeEach(function (html) {
+        //     var url = 'https://github.com/yeyangchen2009/DaZangJing/edit/main/' + vm.route.file;
+        //     var editHtml = '[:memo: 編輯此頁](' + url + ')\n';
+        //     return editHtml + html;
+        //   });
+          
+           hook.afterEach(function (html) {
+             var footer = 
+               '<div style="text-align: center; padding: 20px; color: #666; border-top: 1px solid #eee; margin-top: 40px;">\n' +
+               '<p>📿 <strong>大藏經數字化文獻庫</strong> | 🙏 <em>願所有眾生都能從佛法中獲得智慧</em></p>\n' +
+               '<p style="font-size: 0.9em;">最後更新: ' + new Date().toLocaleDateString('zh-TW') + 
+               ' | <a href="https://github.com/yeyangchen2009/DaZangJing" target="_blank">GitHub</a>' +
+               ' | <a href="#/guide">使用指南</a></p>\n' +
+               '</div>';
+             return html + footer;
+           });
+         }
+      ]
+    }
+  </script>
+  <!-- <script src="lib/docsify.min.js"></script> -->
+
+  <!-- Docsify 核心文件 -->
+  <script src="lib/docsify@4.js"></script>
+  
+  <!-- 搜索插件 -->
+  <script src="lib/search.min.js"></script>
+  
+  <!-- 複製代碼插件 -->
+  <script src="lib/docsify-copy-code@2.js"></script>
+  
+  <!-- 分頁插件 -->
+  <script src="lib/docsify-pagination.min.js"></script>
+  
+  <!-- 縮放圖片插件 -->
+  <script src="lib/zoom-image.min.js"></script>
+  
+  <!-- Emoji 插件 -->
+  <script src="lib/emoji.min.js"></script>
+
+</body>
+</html>
