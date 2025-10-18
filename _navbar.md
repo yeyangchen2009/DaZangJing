@@ -63,3 +63,21 @@
   - [📖 使用指南](guide.md)
   - [📚 变更日志](Changelog.md)
   - [📞 GitHub](https://github.com/yeyangchen2009/DaZangJing)
+  
+- **十藏**
+  - [大藏经](https://yeyangchen2009.github.io/DaZangJing)
+  - [道藏](https://github.com/yeyangchen2009)
+  - [易藏](https://github.com/yeyangchen2009)
+  - [医藏](https://github.com/yeyangchen2009)
+  - [儒藏](https://github.com/yeyangchen2009)
+  - [史藏](https://github.com/yeyangchen2009)
+  - [子藏](https://github.com/yeyangchen2009)
+  - [集藏](https://github.com/yeyangchen2009)
+  - [诗藏](https://github.com/yeyangchen2009)
+  - [艺藏](https://github.com/yeyangchen2009)
+  
+  
+  
+  
+  
+  

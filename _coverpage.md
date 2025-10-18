@@ -13,4 +13,7 @@
 [GitHub倉庫](https://github.com/yeyangchen2009/DaZangJing)
 
 <!-- 背景顏色 -->
-![color](#CDE8CF)
+<!-- ![color](#CDE8CF) -->
+
+<!-- 背景图片 -->
+![](_media/20250908111443.png)
